@@ -4,7 +4,7 @@ For this application, ADB is required to grant the `android.permission.CHANGE_CO
 
 If you are unfamiliar with setting up ADB, you can follow this comprehensive [guide from XDA](https://www.xda-developers.com/install-adb-windows-macos-linux/).
 
-## **Grant the permission:**
+## **How to grant the permission:**
 - Open your command-line interface and enter the following command:
 ```
 adb shell pm grant io.nightdavisao.multilocale android.permission.CHANGE_CONFIGURATION
